@@ -1,0 +1,97 @@
+{
+  "settings": {
+    "schoolName": "Dithuto English Medium School",
+    "motto": "Where Quality Matters Most",
+    "phone": "391 0194",
+    "email": "admin@dithuto.co.bw",
+    "address": "P O Box 301260, Tlokweng, Botswana",
+    "heroTitle": "Dithuto English Medium School",
+    "heroText": "A trusted learning community in Tlokweng, Botswana, shaping confident learners through care, discipline, curiosity, and high quality education.",
+    "welcomeTitle": "A school with the learner at heart.",
+    "welcomeText": "Dithuto English Medium School opened its doors to learners in Tlokweng in January 2014. Since then, the school has stood for purposeful teaching, attentive pastoral care, and a belief that every child deserves the skills and confidence to thrive."
+  },
+  "updates": [
+    {
+      "id": "upd-001",
+      "title": "New learner enquiries are open",
+      "category": "Admissions",
+      "date": "2026-05-15",
+      "summary": "Families in Tlokweng are welcome to contact the office for enrolment guidance and school information.",
+      "published": true
+    },
+    {
+      "id": "upd-002",
+      "title": "Literacy and numeracy focus",
+      "category": "Academics",
+      "date": "2026-05-20",
+      "summary": "This term continues our focus on confident reading, clear writing, and practical problem solving.",
+      "published": true
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-001",
+      "title": "Parent consultation afternoon",
+      "category": "Parents",
+      "date": "2026-06-05",
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "location": "School campus",
+      "description": "Parents meet teachers to discuss learner progress and term goals.",
+      "published": true
+    },
+    {
+      "id": "evt-002",
+      "title": "Sports and wellness day",
+      "category": "School Life",
+      "date": "2026-06-19",
+      "startTime": "08:00",
+      "endTime": "13:00",
+      "location": "School field",
+      "description": "A morning of movement, teamwork, and learner participation.",
+      "published": true
+    },
+    {
+      "id": "evt-003",
+      "title": "Mid-term academic review",
+      "category": "Academics",
+      "date": "2026-07-03",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "Classrooms",
+      "description": "Internal academic review sessions for teachers and learners.",
+      "published": true
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-001",
+      "name": "School Field",
+      "type": "Outdoor sport",
+      "capacity": "Up to 200 guests",
+      "rate": "Contact office for pricing",
+      "description": "A spacious outdoor field suitable for sports practices, community activities, and child-friendly gatherings.",
+      "available": true
+    },
+    {
+      "id": "fac-002",
+      "name": "School Hall",
+      "type": "Indoor events",
+      "capacity": "Up to 120 guests",
+      "rate": "Contact office for pricing",
+      "description": "A flexible indoor venue for meetings, training sessions, presentations, and school-community events.",
+      "available": true
+    },
+    {
+      "id": "fac-003",
+      "name": "Classroom Space",
+      "type": "Training room",
+      "capacity": "Up to 35 guests",
+      "rate": "Contact office for pricing",
+      "description": "Neat classroom spaces for tutoring, workshops, and small educational programmes.",
+      "available": true
+    }
+  ],
+  "bookings": [],
+  "enquiries": []
+}
